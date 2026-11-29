@@ -1,2 +1,4 @@
-# Country-Codes-with-flags-validation-
-You can use this file in your new ideas projects. All code is tested and valid
+## Best for new ideas 
+- Check mobile validation code.
+- Auto-detect location of user by using Google Location API
+  
